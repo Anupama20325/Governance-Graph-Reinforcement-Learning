@@ -1,0 +1,13 @@
+Environment,Method,Reward,Fairness,Violations,Compliance
+Spread,MAPPO,-215.88,0.923,0.0,100.0
+Spread,GNN-MARL,-61.509,0.92,0.0,100.0
+Spread,ConstrainedRL,-97.364,0.944,0.053,94.75
+Spread,Proposed,-36.381,0.904,0.042,95.75
+Adversary,MAPPO,9.138,0.815,0.0,100.0
+Adversary,GNN-MARL,12.972,0.813,0.0,100.0
+Adversary,ConstrainedRL,42.84,0.792,0.06,94.0
+Adversary,Proposed,34.22,0.799,0.082,91.75
+Reference,MAPPO,-126.125,0.515,0.0,100.0
+Reference,GNN-MARL,-106.475,0.51,0.0,100.0
+Reference,ConstrainedRL,-125.857,0.51,0.0,100.0
+Reference,Proposed,-120.395,0.505,0.0,100.0
