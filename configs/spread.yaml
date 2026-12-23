@@ -1,0 +1,30 @@
+# Simple Spread Environment & Algorithm Configuration
+env_name: "Spread"
+num_agents: 5
+max_cycles: 25
+continuous_actions: false
+collision_threshold: 0.30
+comm_radius: 0.80
+
+# Training Hyperparameters
+gamma: 0.99
+gae_lambda: 0.95
+clip_param: 0.2
+ppo_epochs: 4
+batch_size: 32
+buffer_size: 128
+lr_actor: 0.0005
+lr_critic: 0.001
+entropy_coef: 0.01
+max_grad_norm: 0.5
+
+# GGRL Specific Parameters
+lambda_penalty: 1.0
+delta_rep: 0.10
+beta_entropy: 0.10
+
+# ConstrainedRL Specific Parameters
+cost_budget: 0.05
+lr_dual: 0.05
+initial_lambda: 1.0
+
